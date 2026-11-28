@@ -6,7 +6,9 @@ h1{font-size:clamp(2rem,5vw,3.2rem)}h2{font-size:1.8rem}h3{font-size:1.25rem}
 a{color:var(--bd)}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}.narrow{max-width:760px}
 header{background:var(--w);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top,0)}
 .bar{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
-.brand{font:600 1.25rem Vollkorn,Georgia,serif;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;line-height:1.1}
+.brand{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:12px}
+.mono{width:42px;height:42px;flex:none;border-radius:10px;background:var(--g2);display:grid;place-items:center;font:600 1.1rem Vollkorn,Georgia,serif}
+.bn{display:flex;flex-direction:column;line-height:1.2}.bn b{font-size:1.15rem;font-weight:600}
 .brand small{font:400 .8rem Vollkorn,Georgia,serif;color:var(--mut)}
 nav{display:flex;gap:4px 16px;flex-wrap:wrap;margin-inline-start:auto}nav a{color:var(--ink);text-decoration:none;padding:4px 2px;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:var(--rd)}
@@ -41,3 +43,5 @@ footer{background:var(--w);border-top:1px solid var(--line);padding:28px 0}foote
 html[dir=rtl] body,html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] .brand,html[dir=rtl] .tile b,html[dir=rtl] input,html[dir=rtl] textarea{font-family:"Noto Naskh Arabic",Vollkorn,Georgia,serif}
 html[dir=rtl] body{line-height:1.9}
 @media(min-width:761px){html[dir=rtl] .hero{background:linear-gradient(270deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.9) 38%,rgba(255,255,255,.3) 75%,rgba(255,255,255,.08) 100%),url(hero.jpg) center/cover no-repeat;background-color:var(--g)}}
+
+@media(max-width:480px){.bar{gap:12px}.bn{min-width:0}.bn b{font-size:1.05rem}.brand small{font-size:.74rem;line-height:1.25}}
